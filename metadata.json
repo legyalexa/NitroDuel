@@ -1,0 +1,6 @@
+{
+  "name": "NitroDuel 1v1",
+  "description": "Real-time 3D online multiplayer 1v1 car soccer arena built with Three.js and WebSockets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
